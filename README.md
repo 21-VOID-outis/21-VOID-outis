@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Abdul Qadeer Khan 👋
 
-<!--
-**21-VOID-outis/21-VOID-outis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student.  
+💻 Currently learning **C++ and Object-Oriented Programming** . 
+🤖 Interested in **Artificial Intelligence and problem solving**  .
+📚 Focused on building a strong programming foundation.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm Learning
+- C++.
+- Object-Oriented Programming (OOP).
+- Programming fundamentals.
+- Problem solving.
+
+---
+
+## 🛠️ Tools & Technologies
+- C++.
+- Git.
+- GitHub.
+
+---
+
+## 📈 Goals
+- Build useful programming projects.
+- Improve problem solving skills.
+- Learn advanced software development concepts.
+- Explore Artificial Intelligence.
+
+---
+
+## 📫 Connect With Me
+- GitHub: https://github.com/21-VOID-outis
+
+---
+
+⭐ *Always learning, always improving.*
