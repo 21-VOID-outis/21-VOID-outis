@@ -17,8 +17,8 @@
 
 ## 🛠️ Tools & Technologies
 - C++.
-- Git.
-- GitHub.
+- Microsoft Excel.
+- Digital Marketing.
 
 ---
 
